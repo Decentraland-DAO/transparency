@@ -9,12 +9,19 @@ author: 'decentraland'
 image: /images/banners/governance.png
 ---
 
-In the two weeks since the last DAO Committee report, 0 points of interest (POI) have been added to the Decentraland map, 0 grant proposals were approved, 0 names were banned, 0 catalysts have been added to the network, and 0 community polls have passed.
+In the two weeks since the last DAO Committee report, 1 points of interest (POI) have been added to the Decentraland map, 0 grant proposals were approved, 0 names were banned, 0 catalysts have been added to the network, and 0 community polls have passed.
 
 (INTRO: TO BE COMPLETED BY DAO FACILITATOR)
 
 ## Points of Interest
-0 points of interest have been added to Decentraland’s map since the last report.
+1 points of interest have been added to Decentraland’s map since the last report.
+
+
+#### 97, 56: [Bull&amp;Bear](https://governance.decentraland.org/proposal/?id=b3ee844d-da46-4ceb-b96c-34463c91a5f5)
+
+* Yes 100% 2,012,531 VP (8 votes)
+* No 0% 0 VP (0 votes)
+* Abstain 0% 0 VP (0 votes)
 
 
 ## Name Bans
@@ -36,7 +43,6 @@ Since December 1, 0 grants have been approved and the vesting contract(s) will b
 
 ## Points of Interest
 
-* 97, 56: [Bull&amp;Bear](https://governance.decentraland.org/proposal/?id=b3ee844d-da46-4ceb-b96c-34463c91a5f5)
 
 ## Grants
 

@@ -44,7 +44,6 @@ Since November 16, 0 grants have been approved and the vesting contract(s) will 
 
 ## Points of Interest
 
-* 97, 56: [Bull&amp;Bear](https://governance.decentraland.org/proposal/?id=b3ee844d-da46-4ceb-b96c-34463c91a5f5)
 
 ## Grants
 
