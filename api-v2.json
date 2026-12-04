@@ -1,18 +1,18 @@
 {
   "balances": [],
   "income": {
-    "total": 3036.799803200393,
-    "previous": 32.68967850191996,
+    "total": 3002.4950256151124,
+    "previous": 24.026314352696442,
     "details": [
       {
         "name": "Wearable Submission Fee",
         "description": "Funds corresponding to the fee applied to every new Wearable submission to the Decentraland Marketplace",
-        "value": 1454.6639563000178
+        "value": 1519.1593556087123
       },
       {
         "name": "Names Minting Fee",
         "description": "Funds corresponding to the fee applied to Names minting",
-        "value": 1577.277
+        "value": 1478.2464
       },
       {
         "name": "ESTATE DCL Marketplace Sales Fee",
@@ -27,7 +27,7 @@
       {
         "name": "Wearables Minting Fee",
         "description": "Funds corresponding to the 2.5% fee applied to Wearables minting on Polygon network via the Decentraland Marketplace",
-        "value": 4.858846900375
+        "value": 5.0892700064000005
       },
       {
         "name": "DAO Wallets Transactions",
