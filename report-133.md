@@ -44,7 +44,6 @@ Since December 1, 0 grants have been approved and the vesting contract(s) will b
 ## Points of Interest
 
 * -30, -24: [No Name](https://governance.decentraland.org/proposal/?id=75f55bcc-1aa5-420f-97c4-c8bdc6009126)
-* -22, 25: [🔥2x1 Premium Estate Near Center Genesis Plaza](https://governance.decentraland.org/proposal/?id=fec648fe-70a2-46ed-b29a-6731f624d2bb)
 
 ## Grants
 
