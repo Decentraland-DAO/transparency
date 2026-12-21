@@ -43,7 +43,6 @@ Since December 1, 0 grants have been approved and the vesting contract(s) will b
 
 ## Points of Interest
 
-* -30, -24: [No Name](https://governance.decentraland.org/proposal/?id=75f55bcc-1aa5-420f-97c4-c8bdc6009126)
 
 ## Grants
 
