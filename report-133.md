@@ -43,6 +43,7 @@ Since December 1, 0 grants have been approved and the vesting contract(s) will b
 
 ## Points of Interest
 
+* -140, 97: [CBD Plaza](https://governance.decentraland.org/proposal/?id=dbd07e2a-94d2-4eae-90b2-d5edc8bf9f11)
 * -38, -108: [No Name](https://governance.decentraland.org/proposal/?id=6bed7e4f-6871-48e0-9ca7-77427010c5df)
 
 ## Grants
